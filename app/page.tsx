@@ -125,6 +125,9 @@ export default async function DashboardPage() {
         <p className="mt-1 text-[12px]" style={{ color: 'var(--color-text-tertiary)' }}>
           Evaluating {run.model} · {agg.total_entries.toLocaleString()} entries · run {completedDate}
         </p>
+        <p className="mt-3 text-[12px]" style={{ color: 'var(--color-text-tertiary)' }}>
+          Built with Next.js, TypeScript, Neon Postgres, and the Anthropic SDK · deployed on Vercel
+        </p>
       </section>
 
       {/* Intro paragraph */}
@@ -323,7 +326,7 @@ export default async function DashboardPage() {
         >
           <li>
             <strong>Compare across models.</strong> Run the same eval against Claude Opus, GPT-5,
-            Gemini, and open-source models (Llama 4, Qwen 3, DeepSeek-R1) to see whether the
+            Gemini, and open-weight models (Llama 4, Qwen 3, DeepSeek-R1) to see whether the
             directional bias is Claude-specific or a property of LLMs trained on overlapping
             corpora.
           </li>
